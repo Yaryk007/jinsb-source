@@ -7,10 +7,54 @@
    "name": "Dynamic Stage",
    "version": "1.0",
    "author": "Yaryk007",
-   "description": "iPad Stage Manager split-screen multitasking for iPhone. A handle at the bottom lets you split the screen: the current app shrinks to the top half, an App Library picker appears below. Tap an app to run both side by side.",
    "section": "SpringBoard",
+   "description": "iPad Stage Manager split-screen multitasking for iPhone. A handle at the bottom lets you split the screen: the current app shrinks to the top half, an App Library picker appears below. Tap an app to run both side by side.",
+   "prefs": [
+    {
+     "key": "ratio",
+     "title": "Top app size (%)",
+     "kind": "slider",
+     "default": 55,
+     "min": 40,
+     "max": 70,
+     "step": 5
+    }
+   ],
    "file": "packages/com.yaryk007.dynamicstage-1.0.json",
-   "sha256": "235b50bd2db774f0e73f421d99d5dc57f97f0439101b9c736b9c0dd7b3deb28e"
+   "sha256": "318f968fb8424c583b831384dcac91f5cd1a80c8f1bfe69d5ab9b95a21c86e03"
+  },
+  {
+   "id": "com.yaryk007.tweakinstaller",
+   "name": "Tweak Installer",
+   "version": "1.0",
+   "author": "Yaryk007",
+   "section": "Settings",
+   "description": "A jailbreak-style tweak settings panel on SpringBoard. Triple-tap the status bar to open it. Shows every installed tweak with its switch, version and author — manage tweaks without leaving the Home Screen.",
+   "prefs": [
+    {
+     "key": "gesture",
+     "title": "Activation gesture",
+     "kind": "choice",
+     "options": [
+      "Triple-tap status bar",
+      "Long-press status bar",
+      "Triple-tap clock"
+     ],
+     "default": "Triple-tap status bar"
+    },
+    {
+     "key": "opacity",
+     "title": "Panel background opacity (%)",
+     "kind": "slider",
+     "default": 92,
+     "min": 50,
+     "max": 100,
+     "step": 1
+    }
+   ],
+   "file": "packages/com.yaryk007.tweakinstaller-1.0.json",
+   "sha256": "6995f7fea4986982ec05e259397a65a5b7b217e968043c5524bb9d4c59c13e9b"
   }
- ]
+ ],
+ "icon": "icon.png"
 }
