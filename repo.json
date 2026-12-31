@@ -26,22 +26,11 @@
   {
    "id": "com.yaryk007.tweakinstaller",
    "name": "Tweak Installer",
-   "version": "1.0",
+   "version": "1.1",
    "author": "Yaryk007",
    "section": "Settings",
-   "description": "A jailbreak-style tweak settings panel on SpringBoard. Triple-tap the status bar to open it. Shows every installed tweak with its switch, version and author — manage tweaks without leaving the Home Screen.",
+   "description": "A jailbreak-style tweak settings panel on SpringBoard. Triple-tap the status bar to open it. Shows every installed tweak with its on/off state — manage tweaks without leaving the Home Screen.",
    "prefs": [
-    {
-     "key": "gesture",
-     "title": "Activation gesture",
-     "kind": "choice",
-     "options": [
-      "Triple-tap status bar",
-      "Long-press status bar",
-      "Triple-tap clock"
-     ],
-     "default": "Triple-tap status bar"
-    },
     {
      "key": "opacity",
      "title": "Panel background opacity (%)",
@@ -52,8 +41,8 @@
      "step": 1
     }
    ],
-   "file": "packages/com.yaryk007.tweakinstaller-1.0.json",
-   "sha256": "6995f7fea4986982ec05e259397a65a5b7b217e968043c5524bb9d4c59c13e9b"
+   "file": "packages/com.yaryk007.tweakinstaller-1.1.json",
+   "sha256": "372aa206c64d30b30342661af62553ab5b61dbf09840b152b91457a3934cd00b"
   }
  ],
  "icon": "icon.png"
