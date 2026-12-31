@@ -10,7 +10,7 @@
    "description": "iPad Stage Manager split-screen multitasking for iPhone. A handle at the bottom lets you split the screen: the current app shrinks to the top half, an App Library picker appears below. Tap an app to run both side by side.",
    "section": "SpringBoard",
    "file": "packages/com.yaryk007.dynamicstage-1.0.json",
-   "sha256": "0612b2b907328a7a3ef5f6de0269188a79779284c7683c9fb10ae2817f9616fd"
+   "sha256": "0a79763a6c992fdfa61b8f40f221344f7ab8cb4ffa1b0f8488bfd38f916c3f86"
   }
  ]
 }
