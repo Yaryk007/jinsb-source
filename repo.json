@@ -3,6 +3,186 @@
  "description": "Tweaks by Yaryk007.",
  "packages": [
   {
+   "id": "com.yaryk007.dynamicpeninsula",
+   "name": "Dynamic Peninsula",
+   "version": "2.1.0",
+   "author": "qwenwork, ported by Yaryk007",
+   "section": "SpringBoard",
+   "description": "Beta. Music, calls, timers, notifications, torch and more around the Dynamic Island or the notch. It measures the cutout and goes around it; a small one leaves room for buttons and for three activities at once. Port of DynamicPeninsula by qwenwork. Needs \"Stay without jinsb\" switched on.",
+   "prefs": [
+    {
+     "key": "enabled",
+     "title": "Show the peninsula",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "language",
+     "title": "Language (after the next Inject)",
+     "kind": "choice",
+     "options": [
+      "English",
+      "Chinese"
+     ],
+     "default": "English"
+    },
+    {
+     "key": "hideSystem",
+     "title": "Hide iOS's island while the peninsula shows something",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "music",
+     "title": "Music",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "eqColor",
+     "title": "Colour of the bars",
+     "kind": "choice",
+     "options": [
+      "Pink",
+      "Orange",
+      "Green",
+      "Blue",
+      "Purple",
+      "Red",
+      "White",
+      "Mint"
+     ],
+     "default": "Pink"
+    },
+    {
+     "key": "lyrics",
+     "title": "Lyrics (sends title and artist to music.163.com)",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "flyin",
+     "title": "Music app flies into the peninsula",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "notifications",
+     "title": "Notifications",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "notifApps",
+     "title": "Only these apps (bundle identifiers with commas, empty = all)",
+     "kind": "text",
+     "default": ""
+    },
+    {
+     "key": "calls",
+     "title": "Calls",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "battery",
+     "title": "Charging and battery",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "timer",
+     "title": "Timers",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "recording",
+     "title": "Screen recording",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "flashlight",
+     "title": "Torch",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "ringer",
+     "title": "Silent mode",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "volumeHUD",
+     "title": "Volume bar",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "siri",
+     "title": "Glow with Siri",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "autoCollapse",
+     "title": "An open panel closes after (s)",
+     "kind": "slider",
+     "default": 6,
+     "min": 2,
+     "max": 15,
+     "step": 1
+    },
+    {
+     "key": "cutoutWidth",
+     "title": "Width of the island or notch (pt, 0 = measured)",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 240,
+     "step": 1
+    },
+    {
+     "key": "idleStyle",
+     "title": "Shape without a cutout",
+     "kind": "choice",
+     "options": [
+      "Notch",
+      "Wide notch",
+      "Capsule",
+      "None"
+     ],
+     "default": "Notch"
+    },
+    {
+     "key": "islandLength",
+     "title": "Length without a cutout (100 = of the shape)",
+     "kind": "slider",
+     "default": 100,
+     "min": 100,
+     "max": 320,
+     "step": 2
+    },
+    {
+     "key": "islandHeight",
+     "title": "Height without a cutout (20 = of the shape)",
+     "kind": "slider",
+     "default": 20,
+     "min": 20,
+     "max": 52,
+     "step": 1
+    },
+    {
+     "kind": "note",
+     "title": "Tap to open, hold for details, swipe left or right to split off an activity. Notifications it shows still go to Notification Center."
+    }
+   ],
+   "file": "packages/com.yaryk007.dynamicpeninsula-2.1.0.json",
+   "sha256": "a32c1842fd227be8c049342e2cd3db0d819a528f8bb8326288e992d5ce55cb2a"
+  },
+  {
    "id": "com.yaryk007.dynamicstage",
    "name": "Dynamic Stage",
    "version": "1.0",
