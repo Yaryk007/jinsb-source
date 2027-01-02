@@ -5,7 +5,7 @@
   {
    "id": "com.yaryk007.dynamicpeninsula",
    "name": "Dynamic Peninsula",
-   "version": "2.4.0",
+   "version": "2.4.1",
    "author": "qwenwork, ported by Yaryk007",
    "section": "SpringBoard",
    "description": "Beta. Music, calls, timers, notifications, torch and more around the Dynamic Island or the notch. It measures the cutout and goes around it; a small one leaves room for buttons and for three activities at once. On a phone with a notch it also shows the Live Activities of apps. Port of DynamicPeninsula by qwenwork. Needs \"Stay without jinsb\" switched on.",
@@ -197,8 +197,8 @@
      "title": "Tap to open, hold for details, swipe left or right to split off an activity. Notifications it shows still go to Notification Center."
     }
    ],
-   "file": "packages/com.yaryk007.dynamicpeninsula-2.4.0.json",
-   "sha256": "746c34ba18d5914bdf7b4ac122eb1c533cb3d089fb22e65261e4aa6035a683a9"
+   "file": "packages/com.yaryk007.dynamicpeninsula-2.4.1.json",
+   "sha256": "bf14148f5f316e08594e5863b71ea00e2b3d37080a51c53211e36b8db6414045"
   },
   {
    "id": "com.yaryk007.dynamicstage",
