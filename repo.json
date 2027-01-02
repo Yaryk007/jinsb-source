@@ -5,10 +5,10 @@
   {
    "id": "com.yaryk007.dynamicpeninsula",
    "name": "Dynamic Peninsula",
-   "version": "2.5.1",
+   "version": "2.6.0",
    "author": "qwenwork, ported by Yaryk007",
    "section": "SpringBoard",
-   "description": "Beta. Music, calls, timers, notifications, torch and more around the Dynamic Island or the notch. It measures the cutout and goes around it; a small one leaves room for buttons and for three activities at once. On a phone with a notch it also shows the Live Activities of apps. Port of DynamicPeninsula by qwenwork. Needs \"Stay without jinsb\" switched on.",
+   "description": "Beta. Music, calls, timers, notifications, Face ID, torch and more around the Dynamic Island or the notch. It measures the cutout and goes around it; a small one leaves room for buttons and for three activities at once. On a phone with a notch it also shows the Live Activities of apps. Port of DynamicPeninsula by qwenwork. Needs \"Stay without jinsb\" switched on.",
    "prefs": [
     {
      "key": "enabled",
@@ -40,9 +40,9 @@
     },
     {
      "key": "onlyReal",
-     "title": "Only show what apps and iOS send",
+     "title": "Only what apps and iOS send (off: also a timer of its own)",
      "kind": "switch",
-     "default": false
+     "default": true
     },
     {
      "key": "statusRoom",
@@ -127,6 +127,12 @@
      "default": true
     },
     {
+     "key": "faceID",
+     "title": "Face ID",
+     "kind": "switch",
+     "default": true
+    },
+    {
      "key": "ringer",
      "title": "Silent mode",
      "kind": "switch",
@@ -197,34 +203,46 @@
      "title": "Tap to open, hold for details, swipe left or right to split off an activity. Notifications it shows still go to Notification Center."
     }
    ],
-   "file": "packages/com.yaryk007.dynamicpeninsula-2.5.1.json",
-   "sha256": "6defab2ae5e74d52a13c560c12cd83c172ff62ff010dbb74d91827a2545cedce"
+   "icon": "icons/DynamicPeninsula.png",
+   "file": "packages/com.yaryk007.dynamicpeninsula-2.6.0.json",
+   "sha256": "bc66191103a2c9886e87c4c0fbe97d8eca4b4609f2b808aa0792240950d13e89"
   },
   {
    "id": "com.yaryk007.dynamicstage",
    "name": "Dynamic Stage",
-   "version": "1.0",
+   "version": "2.0",
    "author": "Yaryk007",
    "section": "SpringBoard",
-   "description": "iPad Stage Manager split-screen multitasking for iPhone. A handle at the bottom lets you split the screen: the current app shrinks to the top half, an App Library picker appears below. Tap an app to run both side by side.",
+   "icon": "icons/DynamicStage.png",
+   "description": "Beta. Two apps at once on the iPhone. Tap the small handle at the bottom right, or press the Action button together with Volume Up: the app you are in gets shorter and you choose a second one for the space below it. Drag the bar between them to change the sizes, pull it down or tap the cross to end. Going to the Home Screen ends it, too. Needs \"Stay without jinsb\" switched on.",
    "prefs": [
     {
      "key": "ratio",
-     "title": "Top app size (%)",
+     "title": "Upper app's share of the screen (%)",
      "kind": "slider",
      "default": 55,
      "min": 40,
      "max": 70,
      "step": 5
+    },
+    {
+     "key": "handle",
+     "title": "Handle at the bottom right",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "kind": "note",
+     "title": "Action button + Volume Up works with the handle switched off, too."
     }
    ],
-   "file": "packages/com.yaryk007.dynamicstage-1.0.json",
-   "sha256": "318f968fb8424c583b831384dcac91f5cd1a80c8f1bfe69d5ab9b95a21c86e03"
+   "file": "packages/com.yaryk007.dynamicstage-2.0.json",
+   "sha256": "460ae60079b245cf4a6882aa1bcabc3ea245a227596a57c458b570c01b303ac3"
   },
   {
    "id": "com.yaryk007.tweakinstaller",
    "name": "Tweak Installer",
-   "version": "1.1",
+   "version": "1.1.1",
    "author": "Yaryk007",
    "section": "Settings",
    "description": "A jailbreak-style tweak settings panel on SpringBoard. Triple-tap the status bar to open it. Shows every installed tweak with its on/off state — manage tweaks without leaving the Home Screen.",
@@ -239,8 +257,9 @@
      "step": 1
     }
    ],
-   "file": "packages/com.yaryk007.tweakinstaller-1.1.json",
-   "sha256": "ce63e1a596d84ab337f26fa683b9998b896c73817642d1680795db153eba2953"
+   "icon": "icons/TweakInstaller.png",
+   "file": "packages/com.yaryk007.tweakinstaller-1.1.1.json",
+   "sha256": "aaa7532ff05b351e15a8921ecfa6424c43fbf6bacc7edb9ababda701a9def107"
   }
  ],
  "icon": "icon.png"
