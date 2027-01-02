@@ -5,7 +5,7 @@
   {
    "id": "com.yaryk007.dynamicpeninsula",
    "name": "Dynamic Peninsula",
-   "version": "2.7.1",
+   "version": "2.8.0",
    "author": "qwenwork, ported by Yaryk007",
    "section": "SpringBoard",
    "description": "Beta. Music, calls, timers, notifications, Face ID, torch and more around the Dynamic Island or the notch. It measures the cutout and goes around it; a small one leaves room for buttons and for three activities at once. On a phone with a notch it also shows the Live Activities of apps and iOS's own parts of the Dynamic Island: silent mode, Focus, charging, torch, hotspot, AirPlay, screen sharing and more. Port of DynamicPeninsula by qwenwork. Needs \"Stay without jinsb\" switched on.",
@@ -200,12 +200,12 @@
     },
     {
      "kind": "note",
-     "title": "Tap to open, hold for details, swipe left or right to split off an activity. Notifications it shows still go to Notification Center."
+     "title": "Tap opens the app, holding opens the panel. Swipe up on a panel to make it small. Swipe the capsule or a dot into the notch to hide it, swipe away from the notch to get it back. Notifications it shows still go to Notification Center."
     }
    ],
    "icon": "icons/DynamicPeninsula.png",
-   "file": "packages/com.yaryk007.dynamicpeninsula-2.7.1.json",
-   "sha256": "58414f0ee639900ca517c61f74af4543fd799464a8021e0b3a84da0dc4228221"
+   "file": "packages/com.yaryk007.dynamicpeninsula-2.8.0.json",
+   "sha256": "ce759173d1981a138582faec48d2d49613a324d6f311bff43c8e65732158392f"
   },
   {
    "id": "com.yaryk007.dynamicstage",
